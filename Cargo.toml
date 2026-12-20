@@ -1,0 +1,13 @@
+[package]
+name = "ganakix"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.75"
+description = "A thin async client for the Ganakix astrology API: one method per route, any HTTP library."
+license = "MIT"
+authors = ["Ganakix"]
+readme = "README.md"
+publish = false
+
+[dependencies]
+serde_json = "1"
