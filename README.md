@@ -41,6 +41,14 @@ path and query parameters as `&str` (optional ones as `Option<&str>`). Any
 reply outside 2xx is `Error::Api` with the status, the API's code and message,
 and the request id. `Client::call` reaches any route with a request id.
 
+## Live smoke test
+
+One live `/birth-chart` call with a made-up chart, to check a key and a server. It needs `GANAKIX_API_KEY`; `GANAKIX_BASE_URL` is optional (the default is `https://api.ganakix.com/v1`). It prints the request id and exits 0 on success, 1 on an error reply, 2 without a key. It never prints the key. This example sends through the `curl` command, so the crate itself stays free of any HTTP library.
+
+```sh
+GANAKIX_API_KEY=... cargo run --example smoke
+```
+
 ## Develop
 
 ```sh
