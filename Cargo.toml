@@ -7,7 +7,6 @@ description = "A thin async client for the Ganakix astrology API: one method per
 license = "MIT"
 authors = ["Ganakix"]
 readme = "README.md"
-publish = false
 
 [dependencies]
 serde_json = "1"
