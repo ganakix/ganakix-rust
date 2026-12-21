@@ -9,7 +9,14 @@ any async HTTP library and runtime (Rust 1.75+).
 
 ## Install
 
-From GitHub, until the crate is on crates.io:
+From crates.io ([ganakix](https://crates.io/crates/ganakix)), with `serde_json`:
+
+```sh
+cargo add ganakix
+cargo add serde_json
+```
+
+Or from GitHub:
 
 ```sh
 cargo add ganakix --git https://github.com/ganakix/ganakix-rust
